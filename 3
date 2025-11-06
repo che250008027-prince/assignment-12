@@ -1,0 +1,37 @@
+#include <iostream>
+using namespace std;
+
+class Car {
+private:
+    string brand;
+    double price;
+
+public:
+    // Parameterized constructor
+    Car(string b, double p) {
+        brand = b;
+        price = p;
+    }
+
+    // Member function to display details
+    void displayDetails() {
+        cout << "Brand: " << brand << ", Price: $" << price << endl;
+    }
+};
+
+int main() {
+    // Creating two car objects with different values
+    Car car1("Toyota", 25000);
+    Car car2("BMW", 55000);
+
+    // Displaying details of each car
+    cout << "Car 1 Details:" << endl;
+    car1.displayDetails();
+
+    cout << "\nCar 2 Details:" << endl;
+    car2.displayDetails();
+
+    return 0;
+}
+	
+

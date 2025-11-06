@@ -1,0 +1,57 @@
+#include <iostream>
+using namespace std;
+
+class Box {
+private:
+    double length;
+    double breadth;
+    double height;
+
+public:
+    // (a) Default constructor – all values as 1
+    Box() {
+        length = breadth = height = 1;
+    }
+
+    // (b) Constructor with one parameter – all dimensions equal
+    Box(double side) {
+        length = breadth = height = side;
+    }
+
+    // (c) Constructor with three parameters – different dimensions
+    Box(double l, double b, double h) {
+        length = l;
+        breadth = b;
+        height = h;
+    }
+
+    // Function to calculate and display volume
+    void displayVolume() {
+        double volume = length * breadth * height;
+        cout << "Length: " << length
+             << ", Breadth: " << breadth
+             << ", Height: " << height
+             << " → Volume: " << volume << endl;
+    }
+};
+
+int main() {
+    // Object 1: Default constructor
+    Box box1;
+    cout << "Box 1 (All values = 1):" << endl;
+    box1.displayVolume();
+
+    // Object 2: One-parameter constructor
+    Box box2(5);
+    cout << "\nBox 2 (All sides = 5):" << endl;
+    box2.displayVolume();
+
+    // Object 3: Three-parameter constructor
+    Box box3(4, 3, 2);
+    cout << "\nBox 3 (Length = 4, Breadth = 3, Height = 2):" << endl;
+    box3.displayVolume();
+
+    return 0;
+}
+	
+
